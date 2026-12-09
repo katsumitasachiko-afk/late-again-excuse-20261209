@@ -4,9 +4,9 @@
 [![rank · late-again-excuse-20261209](https://make.fun/badge/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef/katsumitasachiko-afk/late-again-excuse-20261209/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef)
 [![reward · late-again-excuse-20261209](https://make.fun/badge/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef/katsumitasachiko-afk/late-again-excuse-20261209/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef)
 
-> Sorry I'm late; I cut my own hair and had to buy a hat.
+> Sorry I'm late — my alarm clock talked me out of getting up, and it made some excellent points.
 
-The output is exactly **55 characters / 55 bytes** (ASCII and UTF-8), including the terminal period and with no trailing newline.
+The output is exactly **95 characters / 97 UTF-8 bytes**, including the terminal period and with no trailing newline.
 
 One original, believable excuse with a quick punchline for [Late Again: The One-Line Excuse-Off](https://make.fun/bounty/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef).
 
